@@ -1,0 +1,41 @@
+canonical_identifier: bkk:krp/KR1a0168/v1
+canonical_location: https://kanripo.org/bkk/KR1a0168/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 易緯乾元序制記
+  date: '2015-08-24 22:01:19.833913'
+  source:
+    repository: kanripo
+    path: KR1a0168
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR1a0168_000.yaml, hash: 'sha256:1f87eac6f10f3f7ea54d1c7bfa4b48fbc66f941a8fc1fcc9047e226a0444f3eb'}
+  - {seq: 1, filename: KR1a0168_001.yaml, hash: 'sha256:c34e0c186a4d2147305e2b6fc875754dcfe2fd3ef1ed81906e0fa815b9a690fd'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1a0168_001.markers.yaml, hash: 'sha256:483f72177c56ccebd1dff867c3311ff8982ecb9a3bb3d9ab503372f8968637ae'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1a0168_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 2867
+  label: 易緯乾元序制記
+  type: section
+  level: 1
+hash: sha256:b35521dc764ce206cfc1cd6f4f3c07f98fcb3430e35da26d11bca1f8655ee62c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

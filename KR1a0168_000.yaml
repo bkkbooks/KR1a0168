@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1a0168/krp/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 易緯乾元序制記
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:01:19.833913'
+  source:
+    repository: kanripo
+    path: KR1a0168/KR1a0168_000.txt
+hash: sha256:1f87eac6f10f3f7ea54d1c7bfa4b48fbc66f941a8fc1fcc9047e226a0444f3eb

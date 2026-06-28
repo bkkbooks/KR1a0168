@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1a0168/WYG/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 易緯乾元序制記
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:01:19.833913'
+  source:
+    repository: kanripo
+    path: KR1a0168/KR1a0168_000.txt
+hash: sha256:40e2e819477a700f94ec07eef97671cd7f75a81b9bdc551aee44fd3bb7acfff4
