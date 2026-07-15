@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1a0168/v1
 canonical_location: https://kanripo.org/bkk/KR1a0168/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 易緯乾元序制記
   date: '2015-08-24 22:01:19.833913'
@@ -21,9 +21,9 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR1a0168_000.yaml, hash: 'sha256:1f87eac6f10f3f7ea54d1c7bfa4b48fbc66f941a8fc1fcc9047e226a0444f3eb'}
-  - {seq: 1, filename: KR1a0168_001.yaml, hash: 'sha256:e1dc6183d9709974f27a79684febebf111da04afe7a77682ee68fa99b08aa26f'}
+  - {seq: 1, filename: KR1a0168_001.yaml, hash: 'sha256:497fd0eee06c117ff15845161452ca2653c7a3a8343e63a8d0f7df392eb93b89'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1a0168_001.markers.yaml, hash: 'sha256:4a87ea418f651fce75abda19474c62751f7649b2a6381d1eb47b680a157f7f2a'}
+  - {seq: 1, role: markers, filename: assets/KR1a0168_001.markers.yaml, hash: 'sha256:8d43996a4fdac08e3d15fc8f7abed18d76c2756bd0f58cea1681f324044c8884'}
 table_of_contents:
 - ref:
     seq: 1
@@ -35,4 +35,7 @@ table_of_contents:
   label: 易緯乾元序制記
   type: section
   level: 1
-hash: sha256:ecb1a2f7aeb0e156283bd692dfc5529754c25acf1374c2e224b82725cd304cbb
+hash: sha256:d400cb8e268edb0a8e84e8570ea078228558de28f049ea19f487de68da13e6a4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
