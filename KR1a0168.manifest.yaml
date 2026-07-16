@@ -23,7 +23,7 @@ assets:
   - {seq: 0, filename: KR1a0168_000.yaml, hash: 'sha256:1f87eac6f10f3f7ea54d1c7bfa4b48fbc66f941a8fc1fcc9047e226a0444f3eb'}
   - {seq: 1, filename: KR1a0168_001.yaml, hash: 'sha256:497fd0eee06c117ff15845161452ca2653c7a3a8343e63a8d0f7df392eb93b89'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1a0168_001.markers.yaml, hash: 'sha256:8d43996a4fdac08e3d15fc8f7abed18d76c2756bd0f58cea1681f324044c8884'}
+  - {seq: 1, role: markers, filename: assets/KR1a0168_001.markers.yaml, hash: 'sha256:a2dfba633546d03c7ebd3e40e438505daa595c0cd44deee002dbaf7f4e95b86b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -35,7 +35,7 @@ table_of_contents:
   label: 易緯乾元序制記
   type: section
   level: 1
-hash: sha256:d400cb8e268edb0a8e84e8570ea078228558de28f049ea19f487de68da13e6a4
+hash: sha256:5ca5af065cbe1130b1acd1515d129aee1e65776fece38371bde367a5e1bf987a
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
